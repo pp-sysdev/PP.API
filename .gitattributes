@@ -1,0 +1,56 @@
+# ============================================
+# Git Attributes for .NET Clean Architecture
+# ============================================
+
+# Auto normalize line endings
+* text=auto eol=lf
+
+# =======================
+# Source code files
+# =======================
+*.cs     text diff=csharp
+*.csproj text merge=union
+*.sln    text eol=crlf
+*.props  text
+*.targets text
+
+# =======================
+# Config & documentation
+# =======================
+*.json   text
+*.xml    text
+*.yml    text
+*.yaml   text
+*.md     text
+*.ps1    text eol=crlf
+*.sh     text eol=lf
+
+# =======================
+# Binary files (never diff)
+# =======================
+*.dll    binary
+*.exe    binary
+*.pdb    binary
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.gif    binary
+*.ico    binary
+*.pdf    binary
+*.zip    binary
+*.7z     binary
+
+# =======================
+# GitHub linguist overrides
+# =======================
+# Treat solution & project files as C#
+*.csproj linguist-language=C#
+*.sln    linguist-language=C#
+
+# =======================
+# Misc
+# =======================
+# Don't diff generated files
+*.designer.cs   linguist-generated
+*.g.cs          linguist-generated
+*.generated.cs  linguist-generated

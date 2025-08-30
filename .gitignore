@@ -1,0 +1,89 @@
+# ---- .NET / Visual Studio ----
+## Build results
+bin/
+obj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+## Visual Studio cache files
+.vs/
+*.dbmdl
+*.dbproj.schemaview
+*.jfm
+
+## User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Auto-generated files
+Generated\ Files/
+*.g.dart
+
+## NuGet packages
+*.nupkg
+*.snupkg
+*.nuspec
+packages/
+*.nuget.props
+*.nuget.targets
+
+## Entity Framework
+*_i.c
+*_p.c
+*_t.c
+*.ide
+*.idb
+*.ipdb
+*.pdb
+*.db
+Migrations/
+
+## Logs
+*.log
+*.tlog
+
+## Rider / JetBrains
+.idea/
+*.sln.iml
+
+## Test results
+TestResult*/
+*.TestResults/
+*.coverage
+*.coveragexml
+
+## Azure
+.publishsettings
+*.pubxml
+*.publishproj
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# ---- Other tooling ----
+# Node (if you ever add frontend code in the solution)
+node_modules/
+npm-debug.log
+yarn-error.log
+.pnpm-debug.log
+
+# ---- Build artifacts ----
+/out/
+/dist/
+/publish/
+/artifacts/
+
+# ---- Config secrets ----
+appsettings.*.local.json
+appsettings.Development.json
+secrets.json
